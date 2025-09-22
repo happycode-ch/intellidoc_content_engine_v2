@@ -1,0 +1,40 @@
+# .gitignore for Content Engine V2
+
+# Content operations (runtime data)
+.content_ops/
+
+# Logs
+*.log
+logs/
+
+# Archives (keep local)
+.archive/
+*.archive
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node modules (if added later)
+node_modules/
+
+# Python cache (if added later)
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Task repository (if local tasks)
+task_repository/
